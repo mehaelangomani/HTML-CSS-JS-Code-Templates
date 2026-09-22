@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript 269 — Student marks database using localStorage</title>
+<style>
+:root{--sea:#0b6f91;--deep:#123b50;--foam:#eef8fc;--line:#b8d9e6;--accent:#2f80d0;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Arial,Segoe UI,sans-serif;background:linear-gradient(135deg,#eef8fc,#e1f2f8);color:var(--deep);padding:24px}
+.top{max-width:980px;margin:0 auto 14px}.top a{color:var(--deep);text-decoration:none;font-weight:800;letter-spacing:1px}
+.page{max-width:980px;margin:0 auto;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 12px 35px rgba(18,59,80,.14)}
+.back{display:inline-block;color:var(--sea);text-decoration:none;font-weight:800;margin-bottom:18px}.number{font-size:13px;letter-spacing:2px;color:#6a7f87;font-weight:800}
+.title{font-size:clamp(26px,4vw,42px);margin:8px 0 10px;color:var(--deep)}
+.subtitle{margin:0 0 22px;color:#647b8a;line-height:1.6}.demo{background:#f7fcfe;border:1px solid var(--line);border-radius:16px;padding:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.row>*{flex:1 1 150px}
+label{display:block;font-weight:700}input,select,textarea{width:100%;padding:12px;margin-top:6px;border:1px solid #a9cfdd;border-radius:9px;background:#fff;color:#123b50;font-size:15px}textarea{min-height:120px;resize:vertical}
+button{padding:11px 16px;border:0;border-radius:9px;background:var(--sea);color:#fff;font-weight:700;cursor:pointer;margin:8px 4px 0 0}button:hover{filter:brightness(1.08)}button.alt{background:#dceef7;color:var(--deep)}button.danger{background:#c44b4b;color:#fff}button.gold{background:var(--sea);color:#fff}
+.output,.result{margin-top:16px;padding:15px;border-left:4px solid var(--accent);background:#f3f9fd;border-radius:8px;line-height:1.7;min-height:44px;white-space:pre-wrap}
+.clock{font:800 clamp(38px,8vw,72px)/1.1 monospace;text-align:center;padding:28px;color:var(--accent);letter-spacing:2px}.bigNumber{text-align:center;font-size:90px;font-weight:900;color:var(--accent)}.buttons{text-align:center}
+.imageBox img{display:block;max-width:100%;width:620px;max-height:380px;object-fit:cover;margin:auto;border-radius:14px}.card{padding:12px;margin:8px 0;border:1px solid #c7e0e6;border-radius:10px;background:#fff}
+.option{padding:10px;border:1px solid #c7e0e6;border-radius:9px;margin:8px 0;font-weight:400}.option input{width:auto;margin:0 7px 0 0}
+.todo{padding-left:0}.todo li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px;border-bottom:1px solid #d5e8ec}.todo li span{cursor:pointer;flex:1}.todo li.done span{text-decoration:line-through;opacity:.55}
+.interactive{padding:24px;border-radius:18px;background:linear-gradient(135deg,#e7f6fc,#fff)}
+table{width:100%;border-collapse:collapse;margin-top:12px}th,td{padding:10px;border:1px solid #b9d7df;text-align:left}th{background:#e7f5fa}
+ul{line-height:1.8}.box{padding:18px;border-radius:14px;background:#e8f6fb;margin-top:12px}.pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#dceff8;margin:3px}
+.error{color:#a52d2d;font-weight:700}.success{color:#176b45;font-weight:700}.muted{opacity:.7;font-size:13px}
+body.night{background:#062b38;color:#dffaff}body.night .page{background:#0c3a49}body.night .demo,body.night .output,body.night .result,body.night .card{background:#092f3b;color:#eaf8ff}
+@media(max-width:600px){body{padding:12px}.page{padding:18px}.row input{flex:1;min-width:150px}}
+</style></head><body><div class="top"><a href="index.html">KUMARI KANDAM · JAVASCRIPT HALL</a></div><main class="page"><a class="back" href="index.html">← RETURN TO HALL</a><div class="number">INSCRIPTION 269</div><h1 class="title">Practical 269: Student marks database using localStorage</h1><p class="subtitle">Interactive JavaScript practical</p><section class="demo"><div class="grid"><input id="prn" placeholder="PRN"><input id="name" placeholder="Name"><input id="marks" type="number" placeholder="Marks"></div><button id="save">Save</button><button id="show">Show database</button><button id="clear" class="danger">Clear</button><div id="o" class="result"></div></section></main></body></html>

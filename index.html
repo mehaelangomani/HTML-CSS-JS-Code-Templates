@@ -1,0 +1,410 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Kumari Kandam</title>
+
+    <link rel="stylesheet" href="assets/theme.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="ambient" autoplay loop preload="auto">
+        <source src="assets/audio/empire-ascends.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="top">
+        <a href="index.html">KUMARI KANDAM · THE LOST SOUTHERN LAND</a>
+    </div>
+
+    <header class="hero">
+
+        <video
+            autoplay
+            muted
+            loop
+            playsinline
+            poster="assets/images/city-of-kumari-kandam.png"
+        >
+            <source
+                src="assets/video/kumari-kandam-cinematic.mp4"
+                type="video/mp4"
+            >
+        </video>
+
+        <button class="sound" id="sound">♫ SOUND ON</button>
+
+        <div class="heroContent">
+
+            <div class="kicker">
+                A journey beneath the southern sea
+            </div>
+
+            <div class="title">
+                KUMARI<br>KANDAM
+            </div>
+
+            <p class="sub">
+                A cinematic practical website shaped as a journey through
+                inscriptions, architecture and living mechanisms.
+            </p>
+
+            <a class="btn" href="#halls">
+                ENTER THE LOST LAND ↓
+            </a>
+
+        </div>
+
+        <div class="ticker">
+            <span>
+                𑁍 தென் கடல் · குமரிக்கண்டம் · INSCRIPTIONS · ARCHITECTURE ·
+                MECHANISMS · KNOWLEDGE · 𑁍 SOUTHERN SEA · KUMARI KANDAM ·
+            </span>
+        </div>
+
+    </header>
+
+
+    <section class="section" id="halls">
+
+        <div class="head">
+
+            <div class="kicker">
+                The gates
+            </div>
+
+            <h2>
+                Three Halls of Knowledge
+            </h2>
+
+            <p>
+                Choose a hall. Each hall contains only the practical questions.
+                Every question opens its own separate webpage, and every
+                webpage has its own source-code page.
+            </p>
+
+        </div>
+
+
+        <div class="gates">
+
+            <a class="gate" href="html/index.html">
+
+                <img src="assets/images/inscription.svg">
+
+                <div class="num">
+                    I
+                </div>
+
+                <h3>
+                    Hall of Inscriptions
+                </h3>
+
+                <p>
+                    HTML — the written structure of the web.
+                </p>
+
+                <span class="btn">
+                    Enter the Hall →
+                </span>
+
+            </a>
+
+
+            <a class="gate" href="css/index.html">
+
+                <img src="assets/images/city-of-kumari-kandam.png">
+
+                <div class="num">
+                    II
+                </div>
+
+                <h3>
+                    Hall of Architecture
+                </h3>
+
+                <p>
+                    CSS — the form, rhythm and visual structure.
+                </p>
+
+                <span class="btn">
+                    Enter the Hall →
+                </span>
+
+            </a>
+
+
+            <a class="gate" href="javascript/index.html">
+
+                <img src="assets/images/underwater-ruins.png">
+
+                <div class="num">
+                    III
+                </div>
+
+                <h3>
+                    Hall of Mechanisms
+                </h3>
+
+                <p>
+                    JavaScript — where the page begins to move and respond.
+                </p>
+
+                <span class="btn">
+                    Enter the Hall →
+                </span>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <section class="section gallery">
+
+        <div class="head">
+
+            <div class="kicker">
+                The world beyond the shore
+            </div>
+
+            <h2>
+                What the sea remembers
+            </h2>
+
+            <p>
+                Use the imagery as atmosphere: temples, maps, water and
+                submerged stone. The practicals themselves remain separate
+                from this cinematic layer.
+            </p>
+
+        </div>
+
+
+        <div class="galleryGrid">
+
+            <div class="photo">
+
+                <img src="assets/images/city-of-kumari-kandam.png">
+
+                <div class="caption">
+                    The imagined city before the sea
+                </div>
+
+            </div>
+
+
+            <div class="photo">
+
+                <img src="assets/images/kumari-kandam-map-reference.png">
+
+                <div class="caption">
+                    The southern map
+                </div>
+
+            </div>
+
+
+            <div class="photo">
+
+                <img src="assets/images/underwater-statue.png">
+
+                <div class="caption">
+                    Stone beneath the water
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="section">
+
+        <div class="head">
+
+            <div class="kicker">
+                A passage through time
+            </div>
+
+            <h2>
+                The descent
+            </h2>
+
+        </div>
+
+
+        <div class="timeline">
+
+            <div class="era">
+
+                <h3>
+                    THE LAND
+                </h3>
+
+                <p>
+                    Temples, rivers, coastlines and settlements form the
+                    visual memory of the world.
+                </p>
+
+            </div>
+
+
+            <div class="era">
+
+                <h3>
+                    THE SEA
+                </h3>
+
+                <p>
+                    Water becomes the transition between the living city
+                    and the submerged remains.
+                </p>
+
+            </div>
+
+
+            <div class="era">
+
+                <h3>
+                    THE INSCRIPTIONS
+                </h3>
+
+                <p>
+                    The visitor enters the three halls and begins opening
+                    the practicals one by one.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer class="footer">
+        KUMARI KANDAM · HTML · CSS · JAVASCRIPT · PRACTICAL COLLECTION
+    </footer>
+
+
+    <!-- MUSIC SCRIPT -->
+    <script>
+
+        const audio = document.getElementById("ambient");
+        const soundButton = document.getElementById("sound");
+
+        let musicStarted = false;
+
+        /*
+         * Try to start the music immediately when the page loads.
+         */
+        async function startMusic() {
+
+            try {
+
+                audio.volume = 1.0;
+
+                await audio.play();
+
+                musicStarted = true;
+                soundButton.textContent = "♫ SOUND ON";
+
+            } catch (error) {
+
+                musicStarted = false;
+                soundButton.textContent = "♫ SOUND ON";
+
+                console.log(
+                    "Browser blocked automatic audio playback."
+                );
+
+            }
+
+        }
+
+
+        /*
+         * Start as soon as the page has loaded.
+         */
+        window.addEventListener("load", startMusic);
+
+
+        /*
+         * Try again when the browser becomes ready.
+         */
+        document.addEventListener("DOMContentLoaded", startMusic);
+
+
+        /*
+         * If autoplay was blocked, start music on the
+         * first interaction with the webpage.
+         */
+        const startOnInteraction = async () => {
+
+            if (!musicStarted) {
+                await startMusic();
+            }
+
+        };
+
+
+        document.addEventListener(
+            "click",
+            startOnInteraction,
+            { once: true }
+        );
+
+
+        document.addEventListener(
+            "keydown",
+            startOnInteraction,
+            { once: true }
+        );
+
+
+        /*
+         * SOUND ON / OFF button.
+         */
+        soundButton.addEventListener("click", async (event) => {
+
+            event.stopPropagation();
+
+            if (audio.paused) {
+
+                try {
+
+                    await audio.play();
+
+                    musicStarted = true;
+                    soundButton.textContent = "♫ SOUND ON";
+
+                } catch (error) {
+
+                    console.error(
+                        "Audio playback failed:",
+                        error
+                    );
+
+                    soundButton.textContent = "♫ SOUND ON";
+
+                }
+
+            } else {
+
+                audio.pause();
+
+                musicStarted = false;
+                soundButton.textContent = "♫ SOUND OFF";
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
